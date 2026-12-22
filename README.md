@@ -60,7 +60,7 @@
 
 ### 📝 Latest Blog Posts — [stefanko.ch](https://stefanko.ch)
 
-<!-- BLOG-POST-LIST:START -->- [Learn Databricks SQL - Part 5 - The star: *, EXCEPT, structs](https://www.stefanko.ch/p/databricks-sql-05-star/) <sub>Dec 21, 2026</sub>- [Open Data Product Standard: when a contract isn&#39;t enough](https://www.stefanko.ch/p/open-data-product-standard-hands-on/) <sub>Dec 21, 2026</sub>- [Learn Databricks SQL - Part 4 - The SELECT list: columns, expressions, aliases, DISTINCT](https://www.stefanko.ch/p/databricks-sql-04-select-list/) <sub>Dec 19, 2026</sub>- [Learn Databricks SQL - Part 3 - A SQL style, and why this one](https://www.stefanko.ch/p/databricks-sql-03-style/) <sub>Dec 06, 2026</sub>- [Learn Databricks SQL - Part 2 - Where and how to run it](https://www.stefanko.ch/p/databricks-sql-02-where-to-run/) <sub>Nov 14, 2026</sub><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Learn Databricks SQL - Part 6 - VALUES, TABLE and FROM first](https://www.stefanko.ch/p/databricks-sql-06-values-table-from/) <sub>Dec 22, 2026</sub>- [Learn Databricks SQL - Part 5 - The star: *, EXCEPT, structs](https://www.stefanko.ch/p/databricks-sql-05-star/) <sub>Dec 21, 2026</sub>- [Open Data Product Standard: when a contract isn&#39;t enough](https://www.stefanko.ch/p/open-data-product-standard-hands-on/) <sub>Dec 21, 2026</sub>- [Learn Databricks SQL - Part 4 - The SELECT list: columns, expressions, aliases, DISTINCT](https://www.stefanko.ch/p/databricks-sql-04-select-list/) <sub>Dec 19, 2026</sub>- [Learn Databricks SQL - Part 3 - A SQL style, and why this one](https://www.stefanko.ch/p/databricks-sql-03-style/) <sub>Dec 06, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ More on [stefanko.ch](https://stefanko.ch)
 
