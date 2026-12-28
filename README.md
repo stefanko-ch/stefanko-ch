@@ -60,7 +60,7 @@
 
 ### 📝 Latest Blog Posts — [stefanko.ch](https://stefanko.ch)
 
-<!-- BLOG-POST-LIST:START -->- [Learn Databricks SQL - Part 8 - GROUP BY and HAVING](https://www.stefanko.ch/p/databricks-sql-08-group-by/) <sub>Dec 27, 2026</sub>- [Learn Databricks SQL - Part 7 - WHERE: filters, NULLs, and the traps](https://www.stefanko.ch/p/databricks-sql-07-where/) <sub>Dec 24, 2026</sub>- [Cross-posting to dev.to from an Astro blog](https://www.stefanko.ch/p/crosspost-to-devto/) <sub>Dec 24, 2026</sub>- [Learn Databricks SQL - Part 6 - VALUES, TABLE and FROM first](https://www.stefanko.ch/p/databricks-sql-06-values-table-from/) <sub>Dec 22, 2026</sub>- [Learn Databricks SQL - Part 5 - The star: *, EXCEPT, structs](https://www.stefanko.ch/p/databricks-sql-05-star/) <sub>Dec 21, 2026</sub><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Learn Databricks SQL - Part 9 - ORDER BY, LIMIT and OFFSET](https://www.stefanko.ch/p/databricks-sql-09-order-by/) <sub>Dec 28, 2026</sub>- [Learn Databricks SQL - Part 8 - GROUP BY and HAVING](https://www.stefanko.ch/p/databricks-sql-08-group-by/) <sub>Dec 27, 2026</sub>- [Learn Databricks SQL - Part 7 - WHERE: filters, NULLs, and the traps](https://www.stefanko.ch/p/databricks-sql-07-where/) <sub>Dec 24, 2026</sub>- [Cross-posting to dev.to from an Astro blog](https://www.stefanko.ch/p/crosspost-to-devto/) <sub>Dec 24, 2026</sub>- [Learn Databricks SQL - Part 6 - VALUES, TABLE and FROM first](https://www.stefanko.ch/p/databricks-sql-06-values-table-from/) <sub>Dec 22, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 ➡️ More on [stefanko.ch](https://stefanko.ch)
 
